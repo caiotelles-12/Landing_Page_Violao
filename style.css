@@ -1,0 +1,194 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  list-style: none;
+}
+
+body {
+  background: #f3e4d8;
+  color: #1c120b;
+  line-height: 1.6;
+  padding-bottom: 10px;
+  position: relative;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  background-image: url(/img/imagem\ do\ violão.png);
+  background-size: cover;
+  background-position: center;
+}
+
+.mascara {
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 90px 20px;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #fff;
+}
+
+.hero p {
+  margin: 20px 0;
+  font-size: 1.3rem;
+  color: #d6cfc4;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 28px;
+  background: #c89b3c;
+  color: #1c120b;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #e6b85c;
+}
+
+/* IDENTIFICAÇÃO */
+.identification {
+  background: #3a2618;
+}
+
+.identification h2 {
+  color: #c89b3c;
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.identification ul {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.default_card {
+  border: 1px solid #5a3c2a;
+  border-radius: 5px;
+  background-color: #4a3223;
+  opacity: 0.9;
+  width: 250px;
+  height: 250px;
+  display: flex;
+  align-items: center;
+  font-size: 1.5rem;
+  text-align: center;
+  box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.3);
+  transition: 0.2s linear;
+  color: #fff;
+}
+
+.default_card:hover {
+  transform: scale(1.05);
+  background-color: #5a3c2a;
+  opacity: 1;
+}
+
+/* SEÇÕES */
+.section {
+  padding: 60px 20px;
+  max-width: 900px;
+  margin: 0 auto;
+  border-left: 1px solid #5a3c2a;
+  border-right: 1px solid #5a3c2a;
+  border-bottom: 1px solid #5a3c2a;
+}
+
+.section.dark {
+  background: #2a1b13;
+}
+
+.dark h2 {
+  margin-bottom: 20px;
+  font-size: 2.5rem;
+  text-align: center;
+  color: #c89b3c;
+}
+
+.cards .default_card {
+  width: 600px;
+  height: 150px;
+  font-size: 1.5rem;
+  margin: 0 auto 20px;
+  text-align: center;
+  background: #4a3223;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  border: 1px solid #4a3223;
+  display: flex;
+  justify-content: space-between;
+}
+
+.cards .default_card .bi {
+  font-size: 2rem;
+  color: #39e439;
+}
+
+/* LISTAS */
+ul li {
+  margin-bottom: 10px;
+  color: #e7e5e4;
+}
+
+/* CARDS */
+.cards {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* DEPOIMENTOS */
+blockquote {
+  margin-bottom: 20px;
+  font-style: italic;
+  color: #e7e5e4;
+}
+
+blockquote span {
+  display: block;
+  margin-top: 8px;
+  font-size: 0.9rem;
+  color: #c9bfae;
+}
+
+/* OFERTA */
+.oferta {
+  text-align: center;
+}
+
+.container_pay {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.oferta h3 {
+  font-size: 2.2rem;
+  margin: 10px 0;
+  color: #c89b3c;
+}
+
+small {
+  color: #c9bfae;
+}
+
+.botao_flutuante {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: none;
+  border: none;
+}

@@ -1,0 +1,34 @@
+@media screen and (max-width: 900px) {
+  .section {
+    max-width: 100%;
+    width: 100%;
+    border-left: none;
+    border-right: none;
+  }
+
+  .cards .default_card {
+    width: 100%;
+    max-width: 100%;
+  }
+}
+
+@media screen and (max-width: 815px) {
+  .identification ul {
+    flex-direction: column;
+    align-items: center;
+    flex-wrap: nowrap;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .identification ul .default_card {
+    width: 100%;
+    max-width: 300px;
+    margin-bottom: 20px;
+  }
+
+  .cards .default_card {
+    display: flex;
+    flex-direction: column-reverse;
+  }
+}
